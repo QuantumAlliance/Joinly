@@ -3,7 +3,6 @@
 Section 2.jpg
 dashboard figma/
 
-temp_auto_push.bat
 # TypeScript incremental build cache
 *.tsbuildinfo
 
@@ -11,4 +10,3 @@ temp_auto_push.bat
 .DS_Store
 Thumbs.db
 .gitignore
-branch_structure.json
